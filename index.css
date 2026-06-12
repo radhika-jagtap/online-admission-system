@@ -1,0 +1,125 @@
+/* =====================
+   RESET & GLOBAL
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =====================
+   HEADER
+===================== */
+header {
+    background: #0d47a1;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+header nav a:hover {
+    opacity: 0.8;
+}
+
+/* =====================
+   HERO SECTION
+===================== */
+.hero {
+    height: 90vh;
+    background: url("images/index.jpeg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: 40px 50px;
+    text-align: center;
+    border-radius: 12px;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    margin-bottom: 15px;
+    font-size: 36px;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 8px;
+    border-radius: 6px;
+    background: #ff9800;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background: #fb8c00;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 2px solid #fff;
+}
+
+.btn.outline:hover {
+    background: #fff;
+    color: #0d47a1;
+}
+
+/* =====================
+   FEATURES
+===================== */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: #e3f2fd;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    background: #0d47a1;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+}

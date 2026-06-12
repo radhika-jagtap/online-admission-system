@@ -1,0 +1,141 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* =====================
+   LOGIN / REGISTER BACKGROUND
+===================== */
+
+.form-body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 15px;
+
+background:url("images/loginrg.jpeg") center/cover no-repeat;
+}
+
+/* =====================
+   FORM BOX
+===================== */
+
+.form-box{
+background:#ffffff;
+padding:30px;
+width:350px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* =====================
+   TITLE
+===================== */
+
+.form-box h2{
+text-align:center;
+margin-bottom:20px;
+color:#0d47a1;
+}
+
+/* =====================
+   INPUT FIELDS
+===================== */
+
+.form-box input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+/* =====================
+   PASSWORD BOX
+===================== */
+
+.password-box{
+position:relative;
+width:100%;
+}
+
+.password-box input{
+width:100%;
+padding:12px;
+padding-right:40px; /* space for eye icon */
+margin-bottom:15px;
+}
+
+/* =====================
+   EYE ICON
+===================== */
+
+.toggle-password{
+position:absolute;
+right:12px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+color:#555;
+font-size:18px;
+}
+
+/* =====================
+   BUTTON
+===================== */
+
+.form-box button{
+width:100%;
+padding:12px;
+background:#0d47a1;
+color:#fff;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+.form-box button:hover{
+background:#1565c0;
+}
+
+/* =====================
+   LINKS
+===================== */
+
+.form-box p{
+text-align:center;
+margin-top:10px;
+}
+
+.form-box a{
+color:#0d47a1;
+text-decoration:none;
+}
+
+.form-box a:hover{
+text-decoration:underline;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media(max-width:480px){
+
+.form-box{
+width:100%;
+padding:25px;
+}
+
+}
+
+

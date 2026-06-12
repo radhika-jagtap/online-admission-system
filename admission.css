@@ -1,0 +1,95 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== Page Background ===== */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(120deg, rgba(13,71,161,0.85), rgba(156,39,176,0.85)),
+        url("https://st2.depositphotos.com/3591429/11430/i/450/depositphotos_114301818-stock-photo-students-studying-together.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Form Container ===== */
+.form-container {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    animation: fadeIn 0.8s ease;
+}
+
+/* ===== Title ===== */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3c72;
+    font-size: 26px;
+}
+
+/* ===== Labels ===== */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* ===== Inputs & Select ===== */
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== Focus Effect ===== */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2a5298;
+    box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.25);
+}
+
+/* ===== Submit Button ===== */
+.btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* ===== Button Hover ===== */
+.btn:hover {
+    box-shadow: 0 10px 25px rgba(57, 108, 202, 0.45);
+    transform: translateY(-2px);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
